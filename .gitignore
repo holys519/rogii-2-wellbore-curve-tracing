@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+uv.lock
+.ipynb_checkpoints/
+
+# Local settings and credentials
+.env
+.kaggle/
+.netrc
+.ssh/
+**/id_rsa
+**/id_ed25519
+**/*_key
+**/*token*
+
+# Data and generated artifacts
+data/
+external_data/
+outputs/
+logs/
+*.pth
+*.pt
+*.ckpt
+g_model/
+l_model/
+models/
+
+# Runtime and editor files
+slurm-*.out
+slurm-*.log
+.cache/
+.local/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

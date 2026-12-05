@@ -1,0 +1,36 @@
+competition:
+  id: rogii-2-wellbore-curve-tracing
+  name: rogii_wellbore_curves_recognition
+  platform: Kaggle
+  metric: Curve-PQ
+  external_data_allowed: false
+
+data:
+  raw_dir: data/raw
+  train_dir: data/train_dataset
+  evaluation_dir: data/evaluation_dataset
+  sample_submission_dir: data/sample_submission
+
+model:
+  architecture: Unet
+  encoder_name: efficientnet-b0
+  encoder_weights: imagenet
+
+train:
+  batch_size: 4
+  epochs: 50
+  lr: 1e-4
+  optimizer: AdamW
+  scheduler: CosineAnnealingLR
+  amp: true
+  num_workers: 4
+
+cv:
+  n_splits: 5
+  strategy: GroupKFold
+  seed: 42
+
+paths:
+  output_dir: outputs
+  model_dir: g_model
+  submission_dir: outputs/submissions
